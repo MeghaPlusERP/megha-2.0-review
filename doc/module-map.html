@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Module map · Megha 2.0 review</title>
+<style>
+:root{--bg:#f4f6fa;--paper:#fff;--fg:#0f172a;--fg2:#334155;--muted:#64748b;--line:#dbe1ea;--accent:#1d4ed8;--flag:#b45309;--flagbg:#fef3c7}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1120;--paper:#121a2b;--fg:#e8edf5;--fg2:#c3cddb;--muted:#8b98ab;--line:#2a3650;--accent:#93b4ff;--flag:#fbbf24;--flagbg:#33270b;color-scheme:dark}}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+#gate{min-height:100vh;display:grid;place-items:center;padding:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:28px;width:min(360px,100%);display:grid;gap:12px}
+.card h1{font-size:18px;margin:0}.card p{margin:0;color:var(--muted);font-size:13px}
+.card input{font:600 22px/1 ui-monospace,Menlo,monospace;letter-spacing:.4em;text-align:center;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+.card button{font:600 14px system-ui;padding:10px;border:0;border-radius:8px;background:var(--accent);color:var(--paper);cursor:pointer}
+.err{color:#dc2626;font-size:13px;min-height:1em}
+#app{max-width:1000px;margin:0 auto;padding:20px 16px 64px}
+#app nav{font-size:13px;margin-bottom:12px}#app nav a{color:var(--accent);text-decoration:none}
+article{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px;overflow-wrap:anywhere}
+article h1{font-size:26px;line-height:1.2;margin-top:0}article h2{font-size:19px;margin-top:28px;border-top:1px solid var(--line);padding-top:16px}
+article a{color:var(--accent)}article blockquote{margin:0 0 12px;padding:8px 14px;border-left:3px solid var(--accent);background:var(--bg);color:var(--fg2)}
+article table{border-collapse:collapse;display:block;overflow-x:auto;font-size:13.5px;margin:12px 0}
+article th,article td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}article th{background:var(--bg)}
+article pre{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px;overflow-x:auto;font-size:12.5px;line-height:1.35}
+article code{font-family:ui-monospace,Menlo,monospace;font-size:.9em}
+.idx h2{font-size:15px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.idx ul{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:4px}
+.idx li a{display:flex;gap:10px;padding:8px 10px;border-radius:6px;text-decoration:none;color:var(--fg)}.idx li a:hover{background:var(--bg)}
+.idx .id{font:500 12px ui-monospace,Menlo,monospace;color:var(--muted);width:66px;flex:none}.idx .v{margin-left:auto;font-size:12px;color:var(--muted)}
+.lock{float:right;font-size:12px;color:var(--muted);cursor:pointer;background:none;border:0}
+</style></head><body>
+<div id="gate"><form class="card" id="f" autocomplete="off"><h1>Megha 2.0 · review pack</h1><p>Enter the PIN you were given.</p>
+<input id="pin" inputmode="numeric" autocomplete="off" aria-label="PIN" autofocus><button>Open</button><div class="err" id="err"></div></form></div>
+<div id="app" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>
+const P={"salt":"SPVcSz3ZX/azrvzG2tGxvA==","iv":"3xRirRP1XO8GkO4e","ct":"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","iter":600000},KIND="md",UP="../";window.M2PAGE="Module map v0.1";
+const d64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function open(pin){
+  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pin),"PBKDF2",false,["deriveKey"]);
+  const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:d64(P.salt),iterations:P.iter,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+  return new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:d64(P.iv)},key,d64(P.ct)));
+}
+function show(text){
+  try{sessionStorage.setItem("m2pin",window.__pin)}catch(e){}
+  if(KIND==="html"){document.open();document.write(text);document.close();return}
+  document.getElementById("gate").hidden=true;const app=document.getElementById("app");app.hidden=false;
+  const body=KIND==="index"?text:marked.parse(text);
+  app.innerHTML='<nav>'+(KIND==="index"?'':'<a href="'+UP+'index.html">← Review pack</a>')+'<button class="lock" id="lock">Lock</button></nav><article class="'+(KIND==="index"?"idx":"")+'">'+body+'</article>';
+  document.getElementById("lock").onclick=()=>{try{sessionStorage.removeItem("m2pin")}catch(e){}location.reload()};
+  if(KIND==="md"){(function(){
+if(window.__m2c)return;window.__m2c=1;
+const css=`#m2c-fab{position:fixed;right:16px;bottom:16px;z-index:2147483000;font:600 14px system-ui,sans-serif;padding:10px 16px;border:0;border-radius:999px;background:#1d4ed8;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
+#m2c-panel{position:fixed;right:16px;bottom:64px;z-index:2147483001;width:min(380px,calc(100vw - 32px));background:#fff;color:#0f172a;border:1px solid #dbe1ea;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:16px;display:grid;gap:8px;font:14px/1.4 system-ui,sans-serif}
+#m2c-panel[hidden]{display:none!important}#m2c-panel h3{margin:0;font-size:15px}#m2c-panel label{font-size:12px;color:#475569;display:grid;gap:3px}
+#m2c-panel input,#m2c-panel textarea{font:14px system-ui,sans-serif;padding:8px;border:1px solid #cbd5e1;border-radius:6px;background:#f8fafc;color:#0f172a;width:100%;box-sizing:border-box}
+#m2c-panel textarea{min-height:110px;resize:vertical}#m2c-row{display:flex;gap:8px;flex-wrap:wrap}
+#m2c-row button{flex:1;font:600 13px system-ui,sans-serif;padding:9px;border-radius:6px;cursor:pointer;border:1px solid #cbd5e1;background:#fff;color:#0f172a}
+#m2c-row .wa{background:#16a34a;border-color:#16a34a;color:#fff}#m2c-msg{font-size:12px;color:#16a34a;min-height:1em}
+.m2c-sec{margin-left:8px;font-size:12px;font-weight:500;color:#64748b;background:none;border:1px solid #cbd5e1;border-radius:999px;padding:1px 8px;cursor:pointer;vertical-align:middle}
+@media print{#m2c-fab,#m2c-panel,.m2c-sec{display:none!important}}`;
+const st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
+const fab=document.createElement("button");fab.id="m2c-fab";fab.type="button";fab.textContent="💬 Comment";
+const pn=document.createElement("div");pn.id="m2c-panel";pn.hidden=true;
+pn.innerHTML='<h3>Comment on this page</h3><label>Your name<input id="m2c-name" autocomplete="name"></label><label>Page<input id="m2c-page" readonly></label><label>Section or screen<input id="m2c-sec" placeholder="e.g. 5. Fields, or the Commodity screen"></label><label>Comment<textarea id="m2c-text" placeholder="What should change, and why?"></textarea></label><div id="m2c-row"><button type="button" class="wa" id="m2c-wa">Send on WhatsApp</button><button type="button" id="m2c-copy">Copy</button><button type="button" id="m2c-x">Close</button></div><div id="m2c-msg"></div>';
+document.body.appendChild(fab);document.body.appendChild(pn);
+const $=id=>document.getElementById(id);
+try{$("m2c-name").value=localStorage.getItem("m2c-name")||""}catch(e){}
+$("m2c-page").value=window.M2PAGE||document.title;
+const openPanel=sec=>{pn.hidden=false;if(sec!==undefined)$("m2c-sec").value=sec;($("m2c-name").value?$("m2c-text"):$("m2c-name")).focus()};
+fab.onclick=()=>pn.hidden?openPanel():(pn.hidden=true);$("m2c-x").onclick=()=>pn.hidden=true;
+const compose=()=>{const n=$("m2c-name").value.trim(),t=$("m2c-text").value.trim(),s=$("m2c-sec").value.trim();
+  if(!t){$("m2c-msg").style.color="#dc2626";$("m2c-msg").textContent="Write the comment first.";return null}
+  try{localStorage.setItem("m2c-name",n)}catch(e){}
+  return "[Megha 2.0 review] "+$("m2c-page").value+(s?" · "+s:"")+"\nFrom: "+(n||"(no name)")+"\n\n"+t};
+const done=m=>{$("m2c-msg").style.color="#16a34a";$("m2c-msg").textContent=m};
+$("m2c-wa").onclick=()=>{const c=compose();if(!c)return;window.open("https://wa.me/?text="+encodeURIComponent(c),"_blank","noopener");done("WhatsApp opened: pick the review group and send.")};
+$("m2c-copy").onclick=async()=>{const c=compose();if(!c)return;try{await navigator.clipboard.writeText(c);done("Copied. Paste it into the review group.")}catch(e){done("Copy blocked by the browser: select the text and copy it by hand.")}};
+window.M2C_SECTIONS=root=>{(root||document).querySelectorAll("h2,h3").forEach(h=>{if(h.querySelector(".m2c-sec"))return;const b=document.createElement("button");b.type="button";b.className="m2c-sec";b.textContent="💬";b.title="Comment on this section";const label=h.textContent.trim();b.onclick=()=>openPanel(label);h.appendChild(b)})};
+})();window.M2C_SECTIONS(app.querySelector("article"))}
+}
+async function attempt(pin,quiet){
+  window.__pin=pin;
+  try{show(await open(pin))}catch(e){if(!quiet)document.getElementById("err").textContent="That PIN did not open the pack."}
+}
+document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();document.getElementById("err").textContent="Opening…";attempt(document.getElementById("pin").value.trim())});
+let saved=null;try{saved=sessionStorage.getItem("m2pin")}catch(e){}
+if(saved)attempt(saved,true);
+</script></body></html>
